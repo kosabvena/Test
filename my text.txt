@@ -7,4 +7,4 @@ double v = Math.Pow(e, Math.Sin(2 * x / 5)) + Math.Pow(e, Math.Cos(x / 2)) + Mat
 
 Debug.WriteLine("x = {0} \tv = {1}", x, v);
 
-it's my code
+it's my code :)
