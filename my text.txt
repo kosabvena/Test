@@ -1,0 +1,10 @@
+using System;
+using System.Diagnostics;
+
+double e = Math.E;
+double x = 0.23;
+double v = Math.Pow(e, Math.Sin(2 * x / 5)) + Math.Pow(e, Math.Cos(x / 2)) + Math.Sqrt(4 / 3 + x);
+
+Debug.WriteLine("x = {0} \tv = {1}", x, v);
+
+it's my code
